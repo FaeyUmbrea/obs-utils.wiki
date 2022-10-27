@@ -32,3 +32,33 @@ Finally, configure the Popout Zoom Delay and decide if you want the Combat Track
 
 ### The Director
 
+The Director Window contains the main set of Controls for this Module.
+Hover over each button to get a brief description of what it does.
+
+In Combat Controls are only active while there is a combat running.
+
+Out of Combat Controls are active when ever there isn't a combat.
+
+#### Track all Owned Tokens
+
+This will automatically Track all Tokens that the User logged in with OBS owns.
+
+#### Track the currently active Owned Token
+
+This will track the current turn combatant token, if that token is owned by the OBS Account.
+
+#### Clone the Selected Player's Viewport
+
+This will copy the Viewport of which ever Player is selected with the Dropdown in the Director.
+
+#### Clone the DM's Viewport
+
+This will copy the Viewport of the DM. This currently only supports one connected DM Account.
+
+#### Fit Map to Scene
+
+Just what it sais on the tin. This will zoom out the map to fit exactly, centered and with minimal bars.
+
+#### Clone the Turn Player's Viewport
+
+This will copy the Viewport of the current Turn Player.
