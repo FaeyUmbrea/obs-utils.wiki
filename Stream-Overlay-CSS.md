@@ -6,16 +6,16 @@ The topmost element also has the class "obs-utils" in case multiple overlay plug
 
 > .overlay 
 > > .[overlay-type] #[overlay id]
+    Overlay ID is the Array Index
+
+    Available overlay types are:
+    * single-line-overlay
 > > > .actor #[actor id]
+      Actor ID is the Foundry Actor ID (i.e. "abcde231231cas")
 > > > > .component .[component-type] #[component id]
+        Component ID is the Array Index
 
-Available overlay types are:
-* single-line-overlay
-
-Available component types are:
-* actor-val-component
-* fa-icon-component
-* plain-text-component
-
-Overlay and Component IDs are their respective Index in the Array. 
-ActorIDs are the actual ActorID of the Actor in Foundry, which is a long alphanumeric String.
+        Available component types are:
+        * actor-val-component
+        * fa-icon-component
+        * plain-text-component
