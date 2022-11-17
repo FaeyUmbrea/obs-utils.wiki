@@ -5,14 +5,14 @@ They are structured and nested and can be overridden using OBS's CSS Feature.
 The topmost element also has the class "obs-utils" in case multiple overlay plugins are rendering something on /stream.
 
 * .overlay 
-* * .[overlay-type] #[overlay id]
-    > Overlay ID is the Array Index
-    >
-    > Available overlay types are:
-    > * single-line-overlay
-* * * .actor #[actor id]
-      > Actor ID is the Foundry Actor ID (i.e. "abcde231231cas")
-* * * * .component .[component-type] #[component id]
+* * .actor #actor[actor id]
+    > Actor ID is the Foundry Actor ID (i.e. "abcde231231cas")
+* * * .[overlay-type] #overlay[overlay id]
+      > Overlay ID is the Array Index
+      >
+      > Available overlay types are:
+      > * single-line-overlay
+* * * * .component .[component-type] #component[component id]
         > Component ID is the Array Index
         >
         > Available component types are:
